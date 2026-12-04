@@ -6,10 +6,17 @@
   "packageRules": [
     {
       "description": "The v5 variant stays on setup-gradle v5: v5.0.2 is the last release with open-source fine-grained caching. The v6 steps in the same files update as normal.",
-      "matchFileNames": [".github/workflows/harness.yml", ".github/workflows/spring.yml"],
-      "matchManagers": ["github-actions"],
-      "matchPackageNames": ["gradle/actions", "gradle/actions/**"],
-      "matchCurrentVersion": "<6",
+      "matchFileNames": [
+        ".github/workflows/harness.yml",
+        ".github/workflows/spring.yml"
+      ],
+      "matchManagers": [
+        "github-actions"
+      ],
+      "matchPackageNames": [
+        "gradle/actions"
+      ],
+      "matchCurrentValue": "/^v5\\./",
       "allowedVersions": "<6"
     }
   ]
